@@ -1,0 +1,19 @@
+/* Custom styles that can't be done with Tailwind */
+        .input-error {
+            border-color: #ef4444;
+        }
+        .error-message {
+            color: #ef4444;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+        }
+        .card-input {
+            letter-spacing: 1px;
+        }
+        .card-input::placeholder {
+            letter-spacing: 0;
+        }
+        .modal {
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+        
