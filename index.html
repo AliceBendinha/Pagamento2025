@@ -293,7 +293,6 @@
                             <i class="fa-brands fa-cc-visa" style="color:#1a1f71; font-size:3rem;"></i>
   
                             <!-- Mastercard "bolinhas" -->
-                             <!-- Mastercard "bolinhas" -->
                             <div style="position:relative; width:60px; height:40px; display:flex; justify-content:center; align-items:center;">
                             <div style="width:40px; height:40px; background:#eb001bb6; border-radius:50%; position:absolute; left:0;"></div>
                             <div style="width:40px; height:40px; background:#f79f1bc0; border-radius:50%; position:absolute; right:0;"></div>
@@ -370,11 +369,8 @@
                 <h3 class="text-lg font-medium text-gray-900 mb-2">Pagamento efetuado com sucesso (simulação)</h3>
                 <p class="text-sm text-gray-500 mb-6">Os detalhes do pagamento foram enviados para o nosso sistema. A sua encomenda será agora processada e enviada para o endereço indicado.</p>
                 <div class="flex space-x-4">
-                    <button onclick="closeModal()" class="flex-1 bg-gray-500 hover:bg-gray-600 text-white font-bold py-2 px-4 rounded-md transition duration-200">
-                        Fechar
-                    </button>
-                    <button onclick="sendTelegram()" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-md transition duration-200">
-                        <i class="fab fa-telegram mr-2"></i> Enviar para Telegram
+                    <button onclick="sendAndClose()" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-md transition duration-200">
+                        <i class="fas fa-times mr-2"></i> Fechar
                     </button>
                 </div>
             </div>
